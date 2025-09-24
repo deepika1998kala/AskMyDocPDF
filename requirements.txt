@@ -24,6 +24,7 @@ faiss-cpu==1.7.4
 huggingface-hub==0.16.4
 transformers==4.34.0
 torch==2.2.0
+langchain-community==0.2.0
 
 # Optional but recommended for embeddings
 sentence-transformers==2.2.2
