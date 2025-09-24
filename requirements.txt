@@ -1,0 +1,33 @@
+# langchain==0.0.184
+# PyPDF2==3.0.1
+# python-dotenv==1.0.0
+# streamlit==1.18.1
+# openai==0.27.6
+# faiss-cpu==1.7.4
+# altair==4
+# tiktoken==0.4.0
+# # uncomment to use huggingface llms
+# # huggingface-hub==0.14.1
+
+# # uncomment to use instructor embeddings
+# # InstructorEmbedding==1.0.1
+# # sentence-transformers==2.2.2
+
+# Core
+langchain==0.0.184
+streamlit==1.18.1
+python-dotenv==1.0.0
+PyPDF2==3.0.1
+faiss-cpu==1.7.4
+
+# For Hugging Face embeddings & LLM
+huggingface-hub==0.16.4
+transformers==4.34.0
+torch==2.2.0
+
+# Optional but recommended for embeddings
+sentence-transformers==2.2.2
+
+# Other utils
+altair==4.2.2
+tiktoken==0.4.0
